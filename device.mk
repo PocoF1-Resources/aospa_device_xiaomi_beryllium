@@ -221,7 +221,7 @@ PRODUCT_SYSTEM_PROPERTIES += \
 
 # Fingerprint
 PRODUCT_PACKAGES += \
-    android.hardware.biometrics.fingerprint@2.3-service.xiaomi_beryllium
+    android.hardware.biometrics.fingerprint-service.xiaomi
 
 PRODUCT_VENDOR_PROPERTIES += \
     persist.vendor.fingerprint.type=rear
