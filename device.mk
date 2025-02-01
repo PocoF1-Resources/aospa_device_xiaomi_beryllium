@@ -223,6 +223,9 @@ PRODUCT_SYSTEM_PROPERTIES += \
 PRODUCT_PACKAGES += \
     android.hardware.biometrics.fingerprint@2.3-service.xiaomi_beryllium
 
+PRODUCT_VENDOR_PROPERTIES += \
+    persist.vendor.fingerprint.type=rear
+
 # FM
 PRODUCT_VENDOR_PROPERTIES += \
     vendor.hw.fm.init=0
